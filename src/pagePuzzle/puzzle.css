@@ -1,0 +1,56 @@
+.mainPage {
+    width: 100%;
+    height: 100vh;
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.puzzleContainer {
+    border: solid 5px rgb(60, 33, 56);
+    width: 40%;
+    border-radius: 10px;
+    background-color: rgb(250, 212, 241);
+    padding: 5px;
+}
+
+.resultContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.resultContainer button {
+    border-radius: 10px;
+    width: 40%;
+    height: 50px;
+    background-color: blanchedalmond;
+    margin-top: 10px
+}
+
+.length {
+    width: 100%;
+    text-align: left;
+}
+
+hr {
+    background-color: rgb(60, 33, 56);
+}
+
+.file {
+    border-radius: 10px;
+    background-color: blanchedalmond;
+    border: solid 0.5px rgb(60, 33, 56);
+    font-size: 15px;
+    padding: 4px;
+    margin-bottom: 10px;
+
+}
+
+.result {
+    margin-top: 10px;
+    word-break: break-all;
+}
